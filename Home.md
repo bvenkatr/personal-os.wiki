@@ -1,4 +1,5 @@
-####Adding user to sudo group in docker container
+```
+Adding user to sudo group in docker container
 docker run -it ubuntu:14.04 /bin/bash
 adduser venkat
 adduser venkat sudo
@@ -9,3 +10,4 @@ exit
 docker run -it ubuntu:14.01 /bin/bash
 it again creates a new container and you don't see venkat as a username
 cat /etc/passwd
+```
